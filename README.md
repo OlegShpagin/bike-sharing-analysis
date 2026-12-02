@@ -19,7 +19,7 @@
 ## Воспроизведение
 
 ```
-git clone <адрес репозитория>
+git clone https://github.com/OlegShpagin/bike-sharing-analysis.git
 cd bike-sharing-analysis
 pip install -r requirements.txt
 dvc pull
